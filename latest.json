@@ -1,1 +1,1 @@
-{"versionCode": 20, "apk": "https://raw.githubusercontent.com/tanishqatwork/call-notes-app/main/CallNotes.apk", "notes": "Long calls are much faster with steadier speaker labels, better answers when you ask about calls, and Send diagnostics in Settings."}
+{"versionCode": 22, "apk": "https://raw.githubusercontent.com/tanishqatwork/call-notes-app/main/CallNotes.apk", "notes": "Optional Deepgram key in Settings, faster Hindi-to-Hinglish clean-up."}
